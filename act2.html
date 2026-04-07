@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        <style>
+            p,h1{
+                font-family: monospace;
+            }
+            .rotate-on-load {
+
+animation: rotateClockwise 10s infinite ease-in-out;
+
+}
+
+@keyframes rotateClockwise {
+
+from {
+
+transform: rotate(0deg);
+
+}
+
+to {
+
+transform: rotate(360deg);
+
+}
+
+}
+        </style>
+</head>
+
+<body>
+    <div class="container-fluid mt-2">
+        <h1 class="p-4 bg-primary text-white text-center">Example of container fluid</h1>
+        <div class="d-flex align-items-strectch">
+            <img src="https://png.pngtree.com/png-vector/20240204/ourmid/pngtree-simple-pink-flower-png-image_11607032.png"
+                alt="" width="150" class="border h-100 object-fit-cover rotate-on-load rounded rounded-circle">
+        
+
+        <div class="d-flex align-items-center bg-secondary text-white">
+            <p class="p-2 mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt ea culpa enim.
+                Aliquam, ducimus, perferendis iure quis vel dolores velit deleniti veniam iusto nihil animi iste est
+                reiciendis nobis in harum nam ratione asperiores, quidem mollitia! Architecto voluptates harum
+                dignissimos veniam saepe vitae placeat totam blanditiis? Similique earum optio deleniti!</p>
+        </div>
+    </div>
+</body>
+
+</html>
